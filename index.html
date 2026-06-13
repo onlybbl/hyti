@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>火影忍者人格测试</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 封面页 -->
+    <div id="cover" class="page active">
+        <div class="cover-content">
+            <img src="封面头像.jpg" alt="封面头像" class="cover-avatar">
+            <h1 class="title">火影忍者人格测试</h1>
+            <p class="subtitle">NARUTO PERSONALITY TEST</p>
+            <div class="start-button-container">
+                <button id="startButton" class="start-button" onclick="startTest()">
+                    开始测试
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 测试页 -->
+    <div id="test" class="page">
+        <div class="test-header">
+            <span class="question-progress">第 <span id="currentQuestion">1</span> / <span id="totalQuestions">20</span> 题</span>
+            <div class="progress-bar-container">
+                <div id="testProgress" class="test-progress"></div>
+            </div>
+        </div>
+        <div class="question-container" id="questionContainer">
+            <!-- 题目将通过JavaScript动态生成 -->
+        </div>
+        <div class="submit-container">
+            <button id="submitButton" class="submit-button" onclick="checkAndSubmit()">
+                查看结果
+            </button>
+        </div>
+    </div>
+
+    <!-- 结果页 -->
+    <div id="result" class="page">
+        <div class="result-content">
+            <div class="result-card">
+                <div class="result-avatar-container">
+                    <img id="resultAvatar" src="" alt="角色头像" class="result-avatar">
+                </div>
+                <h2 id="resultTitle" class="result-title"></h2>
+                <p class="result-subtitle">你的火影忍者角色</p>
+                <p id="resultDescription" class="result-description"></p>
+                <button id="restartButton" class="restart-button" onclick="restartTest()">
+                    重新测试
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
